@@ -1,0 +1,30 @@
+info:
+  name: Create Card
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/cards"
+  body:
+    type: json
+    data: |-
+      {
+        "playerName": "Derek Jeter",
+        "year": 1993,
+        "brand": "Topps",
+        "set": "Traded",
+        "cardNumber": "98T",
+        "sport": "Baseball",
+        "team": "New York Yankees",
+        "condition": "RAW",
+        "estimatedValue": 150.00,
+        "notes": "Rookie card"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

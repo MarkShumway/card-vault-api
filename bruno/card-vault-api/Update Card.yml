@@ -1,0 +1,32 @@
+info:
+  name: Update Card
+  type: http
+  seq: 6
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/cards/1"
+  body:
+    type: json
+    data: |-
+      {
+        "playerName": "Mike Trout",
+        "year": 2011,
+        "brand": "Topps",
+        "set": "Update Series",
+        "cardNumber": "US175",
+        "sport": "Baseball",
+        "team": "Los Angeles Angels",
+        "condition": "GRADED",
+        "grade": "9.5",
+        "grader": "PSA",
+        "estimatedValue": 550.00,
+        "notes": "Upgraded grade estimate"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
